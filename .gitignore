@@ -1,0 +1,38 @@
+# === Java / Maven / Spring Boot ===
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# === IDE ===
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+bin/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Spring Boot ===
+*.log
+logs/
+
+# === Build ===
+build/
+out/
+*.class
+*.jar
+!**/src/**/resources/**/*.jar
+
+# === Env ===
+.env
+*.env
